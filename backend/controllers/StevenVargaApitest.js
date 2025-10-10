@@ -40,3 +40,18 @@ if (require.main === module) {
   });
 }
 
+/*
+# setup:
+npm install dotenv --save
+npm install --save-dev hardhat@^2.26.0
+npm install --save-dev @nomicfoundation/hardhat-toolbox
+npm install --save-dev @openzeppelin/contracts@=5.0.0
+
+npx hardhat node
+npx hardhat run scripts/deploy.js --network localhost  # deploy contracts to local fork, add values .env
+node backend/controllers/StevenVargaApitest.js         # invoke contract expecting zeroes
+npx hardhat run scripts/seed.js --network localhost    # load some initial deposits
+node backend/controllers/StevenVargaApitest.js         # invoke contract, 
+*/
+
+
